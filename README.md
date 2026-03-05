@@ -37,17 +37,10 @@ After merging the datasets and dropping countries with missing GDP (PPP) data fo
 - Life satisfaction measures can be affected by survey wording, cultural response styles, and social desirability bias
 - Very few ultra-high-income countries → limited evidence in the extreme right tail
 
-## Reproducibility
-### Option A: Run the notebook
+## How to run the analysis
 
-Open:
+The full analysis is available in the Jupyter Notebook:
 
-- `notebooks/easterlin_paradox.ipynb`
+notebooks/easterlin_paradox.ipynb
 
-### Option B: Install dependencies
-
-```bash
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
-pip install -r requirements.txt
-```
+Open the notebook and run the cells to reproduce the results.
