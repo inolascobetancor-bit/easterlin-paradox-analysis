@@ -38,3 +38,16 @@ After merging the datasets and dropping countries with missing GDP (PPP) data fo
 - Very few ultra-high-income countries → limited evidence in the extreme right tail
 
 ## Reproducibility
+### Option A: Run the notebook
+
+Open:
+
+- `notebooks/easterlin_paradox.ipynb`
+
+### Option B: Install dependencies
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # Windows: .venv\\Scripts\\activate
+pip install -r requirements.txt
+```
